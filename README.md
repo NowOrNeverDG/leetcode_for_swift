@@ -9,8 +9,9 @@ Usage<br>
 
 | ID  | Title | Difficulty | Tag | 
 | - | - | - | - |
-| 0001 | [Two Sum]() | Eazy | double-pointer |
+| 0001 | [Two Sum]() | Eazy | One-pass hash map |
 | 0005 | [Longest Palindromic Substring]() | Medium | double-pointer |
+| 0015 | [3Sum]() | Medium | double-pointer |
 | 0018 | [4Sum]() | Medium | double-pointer |
 | 0026 | [Remove Duplicates from Sorted Array]() | Easy | double-pointer |
 | 0027 | [Remove Element]() | Easy | double-pointer |

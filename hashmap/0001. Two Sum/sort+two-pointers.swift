@@ -1,3 +1,5 @@
+/// Sort + two pointers
+
 class Solution {
     func twoSum(_ nums: [Int], _ target: Int) -> [Int] {
         var numsIdx = [[Int]]()
@@ -23,3 +25,6 @@ class Solution {
         return []
     }
 }
+
+/// Time Complexity: O(n \log n)
+/// Space Complexity: O(n)
