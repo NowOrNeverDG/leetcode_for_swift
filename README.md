@@ -15,7 +15,7 @@ Usage<br>
 | 0018 | [4Sum]() | Medium | two-pointer |
 | 0026 | [Remove Duplicates from Sorted Array]() | Easy | two-pointer |
 | 0027 | [Remove Element]() | Easy | two-pointer |
-| 0042 | [Trapping Rain Water](./two_pointer/0042.%20Trapping%20Rain%20Water/) | Hard | two-pointer |
+| 0042 | [Trapping Rain Water]() | Hard | two-pointer |
 | 0050 | [Pow(x, n)]() | Easy | binary exponentiation |
 | 0069 | [Sqrt(x)]() | Easy | binary search |
 | 0088 | [Merge Sorted Array]() | Easy | two-pointer |
