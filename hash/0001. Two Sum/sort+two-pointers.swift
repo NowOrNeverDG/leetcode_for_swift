@@ -1,4 +1,4 @@
-/// Sort + two pointers
+/// Sort + two-pointer
 
 class Solution {
     func twoSum(_ nums: [Int], _ target: Int) -> [Int] {

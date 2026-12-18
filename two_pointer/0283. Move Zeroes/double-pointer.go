@@ -1,6 +1,6 @@
 package solution
 
-//double-pointers
+// two-pointer
 
 func moveZeroes(nums []int) {
 	slow := 0

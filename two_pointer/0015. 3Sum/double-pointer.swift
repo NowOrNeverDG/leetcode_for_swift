@@ -1,4 +1,4 @@
-/// sorting + double pointer
+/// sorting + two-pointer
 
 class Solution {
     func threeSum(_ nums: [Int]) -> [[Int]] {

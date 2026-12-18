@@ -1,4 +1,4 @@
-//double-pointers
+// two-pointer
 
 class Solution {
     func moveZeroes(_ nums: inout [Int]) {
