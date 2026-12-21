@@ -10,6 +10,7 @@ Usage<br>
 | ID  | Title | Difficulty | Tag | 
 | - | - | - | - |
 | 0001 | [Two Sum]() | Eazy | One-pass hash map |
+| 0003 | [Longest Substring Without Repeating Characters]() | Medium | two-pointer |
 | 0005 | [Longest Palindromic Substring]() | Medium | two-pointer |
 | 0015 | [3Sum]() | Medium | two-pointer |
 | 0018 | [4Sum]() | Medium | two-pointer |
@@ -36,7 +37,7 @@ Usage<br>
 | 0116 | [Populating Next Right Pointers in Each Node]() | Medium | dfs/bfs preorder |
 | 0119 | [Pascal's Triangle II]() | Easy | dfs pascal_triangle | 
 | 0124 | [Binary Tree Maximum Path Sum]() | Hard | dfs postorder |
-| 0128 | [Longest Consecutive Sequence](./hash/0128.%20Longest%20Consecutive%20Sequence/) | Medium | Hash Set |
+| 0128 | [Longest Consecutive Sequence]() | Medium | Hash Set |
 | 0129 | [Sum Root to Leaf Numbers]() | Medium | dfs preorder |
 | 0144 | [Binary Tree Preorder Traversal]() | Easy | dfs preorder |
 | 0145 | [Binary Tree Postorder Traversal]() | Easy | dfs postorder |
