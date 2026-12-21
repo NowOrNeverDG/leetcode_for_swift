@@ -59,6 +59,7 @@ Usage<br>
 | 0344 | [Reverse String]() | Easy | two-pointer |
 | 0360 | [Sort Transformed Array]() | Medium | two-pointer |
 | 0404 | [Sum of Left Leaves]() | Easy | dfs preorder |
+| 0438 | [Find All Anagrams in a String]() | Medium | two-pointer |
 | 0450 | [Delete Node in a BST]() | Medium | bst dfs trim_tree preorder |
 | 0513 | [Find Bottom Left Tree Value]() | Medium | bfs |
 | 0515 | [Find Largest Value in Each Tree Row]() | Medium | bfs/dfs preorder |
