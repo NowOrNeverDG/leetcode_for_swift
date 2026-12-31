@@ -4,7 +4,7 @@ package solution
 
 import "sort"
 
-func merge(intervals [][]int) [][]int{
+func merge(intervals [][]int) [][]int {
 	if len(intervals) == 0 {
 		return nil
 	}
