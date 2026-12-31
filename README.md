@@ -18,6 +18,8 @@ Usage<br>
 | 0027 | [Remove Element]() | Easy | two-pointer |
 | 0042 | [Trapping Rain Water]() | Hard | two-pointer |
 | 0050 | [Pow(x, n)]() | Easy | binary exponentiation |
+| 0053 | [Maximum Subarray]() | Medium | DP / prefix sum |
+| 0056 | [Merge Intervals]() | Medium | greedy |
 | 0069 | [Sqrt(x)]() | Easy | binary search |
 | 0088 | [Merge Sorted Array]() | Easy | two-pointer |
 | 0094 | [Binary Tree Inorder Traversal]() | Easy | dfs inorder |
@@ -66,6 +68,7 @@ Usage<br>
 | 0520 | [Detect Capital]() | Easy | string ｜
 | 0538 | [Convert BST to Greater Tree]() | Medium | bst dfs inorder |
 | 0543 | [Diameter of Binary Tree]() | Easy | dfs postorder |
+| 0560 | [Subarray Sum Equals K]() | Medium | prefix sum + hash map |
 | 0572 | [Subtree of Another Tree]() | Easy | dfs preorder |
 | 0589 | [N-ary Tree Preorder Traversal]() | Easy | dfs n-ary_tree preporder | 
 | 0617 | [Merge Two Binary Trees]() | Easy | dfs construct_tree preorder |
